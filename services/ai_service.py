@@ -12,9 +12,10 @@ def generate_response(prompt):
         raise ValueError("GEMINI_API_KEY missing from .env file")
 
     client = genai.Client(api_key=api_key)
+    model_name = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
 
     response = client.models.generate_content(
-        model="gemini-3.5-flash-lite",
+        model=model_name,
         contents=prompt
     )
 
