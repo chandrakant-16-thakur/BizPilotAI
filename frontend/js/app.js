@@ -1,7 +1,7 @@
 const API_URL =
-    window.location.port === "8000" && window.location.protocol.startsWith("http")
-        ? window.location.origin
-        : "http://127.0.0.1:8000";
+    window.location.hostname === "127.0.0.1" || window.location.hostname === "localhost"
+        ? "http://127.0.0.1:8000"
+        : "https://bizpilotai-09rs.onrender.com";
 
 const TOKEN_STORAGE_KEY = "bizpilot_access_token";
 
