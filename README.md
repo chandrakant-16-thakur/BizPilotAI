@@ -93,4 +93,6 @@ The objective of BizPilot AI is to demonstrate practical AI integration, lead ma
 
 ## 👨‍💻 Project
 
-Developed as part of the Codenixia AI / LLM / Automation Internship Program – Round 1 Practical Assessment.
+## 👨‍💻 About
+
+BizPilot AI is an independent project demonstrating AI-powered business assistance, customer relationship management, and workflow automation.
